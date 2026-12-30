@@ -56,7 +56,7 @@ export default function License() {
               rel="noopener noreferrer"
               className={`${btnPrimary} w-full`}
             >
-              ⬇ Tải Proud Executor miễn phí
+              ⬇ Tải Proud miễn phí
             </a>
 
             <div className="grid gap-3 sm:grid-cols-2">

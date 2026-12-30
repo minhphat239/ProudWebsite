@@ -24,14 +24,14 @@ export default function Hero() {
           </div>
 
           <h1 className="mt-6 text-5xl font-black leading-[1.05] tracking-tight text-stone-900 sm:text-6xl lg:text-7xl">
-            <span className="text-gradient">Proud Executor</span>
+            <span className="text-gradient">Proud</span>
           </h1>
           <h2 className="mt-4 text-xl font-bold text-stone-800 sm:text-2xl">
             Roblox Executor — Dùng thử {TRIAL_DAYS} ngày miễn phí
           </h2>
 
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-stone-600 sm:text-lg lg:mx-0">
-            Proud Executor với tỉ lệ thành công{" "}
+            Proud với tỉ lệ thành công{" "}
             <b className="text-crimson">UNC 96%</b>, tự mở Roblox và tự inject chỉ với 1 cú nhấp chuột.
             Dùng thử miễn phí <b className="text-crimson">{TRIAL_DAYS} ngày</b> — không khảo sát, không
             đăng ký thuê bao tự động. Sau đó chỉ cần <b>license.key</b> theo máy (tối đa{" "}
@@ -63,7 +63,7 @@ export default function Hero() {
           <div className="glass animate-float rounded-[2rem] p-3">
             <img
               src="/images/proud-main.png"
-              alt="Giao diện Proud Executor"
+              alt="Giao diện Proud"
               className="aspect-[4/3] w-full rounded-[1.5rem] object-cover"
             />
           </div>

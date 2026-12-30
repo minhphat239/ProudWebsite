@@ -7,15 +7,14 @@ export const btnGold =
 export const btnGhost =
   "glass inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-3.5 font-semibold text-crimson-deep transition duration-300 hover:-translate-y-0.5 hover:bg-white/80";
 
+// Logo = avatar Proud (D:\RealCrack\ProudDiscord\assets\proud_avatar.png -> public/images/proud-avatar.png)
 export function Logo({ className = "h-10 w-10" }: { className?: string }) {
   return (
-    <div
-      className={`grid shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-crimson to-crimson-deep shadow-lg shadow-crimson/30 ${className}`}
-    >
-      <svg viewBox="0 0 24 24" className="h-1/2 w-1/2 text-gold" fill="currentColor" aria-hidden="true">
-        <path d="M12 2.5l2.7 6.1 6.6.6-5 4.4 1.5 6.5L12 16.8 6.2 20.1l1.5-6.5-5-4.4 6.6-.6z" />
-      </svg>
-    </div>
+    <img
+      src="/images/proud-avatar.png"
+      alt="Proud"
+      className={`shrink-0 rounded-2xl object-cover shadow-lg shadow-crimson/25 ${className}`}
+    />
   );
 }
 

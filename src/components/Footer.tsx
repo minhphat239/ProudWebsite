@@ -10,7 +10,7 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <Logo className="h-10 w-10" />
               <span className="text-lg font-extrabold text-stone-900">
-                Proud<span className="text-crimson"> Executor</span>
+                Proud
               </span>
             </div>
             <p className="mt-4 max-w-xs leading-relaxed text-stone-600">
@@ -37,7 +37,7 @@ export default function Footer() {
           <div>
             <h4 className="font-extrabold text-stone-900">Lưu ý</h4>
             <p className="mt-4 text-sm leading-relaxed text-stone-600">
-              Proud Executor là công cụ dành cho mục đích học tập và nghiên cứu. Việc sử dụng công cụ can
+              Proud là công cụ dành cho mục đích học tập và nghiên cứu. Việc sử dụng công cụ can
               thiệp vào Roblox có thể vi phạm Điều khoản dịch vụ của Roblox và có rủi ro bị khóa tài khoản.
               Hãy chỉ sử dụng trên tài khoản của chính bạn và tự chịu rủi ro — chúng tôi không bảo hành
               tài khoản Roblox.
@@ -46,7 +46,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 border-t border-white/80 pt-6 text-center text-sm text-stone-500">
-          © 2026 Proud Executor. Bảo lưu mọi quyền.
+          © 2026 Proud. Bảo lưu mọi quyền.
         </div>
       </div>
     </footer>

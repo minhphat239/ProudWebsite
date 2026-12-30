@@ -31,7 +31,7 @@ export default function Navbar() {
         <a href="#top" className="flex items-center gap-3">
           <Logo className="h-10 w-10" />
           <span className="text-lg font-extrabold tracking-tight text-stone-900">
-            Proud<span className="text-crimson"> Executor</span>
+            Proud
           </span>
         </a>
 

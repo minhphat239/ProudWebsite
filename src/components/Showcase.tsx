@@ -34,7 +34,7 @@ function Lightbox({ src, alt, onClose }: { src: string; alt: string; onClose: ()
 export function Showcase() {
   const [active, setActive] = useState<{ src: string; alt: string } | null>(null);
 
-  const big = { src: "/images/proud-main.png", alt: "Giao diện chính của Proud Executor" };
+  const big = { src: "/images/proud-main.png", alt: "Giao diện chính của Proud" };
   const small = [
     { src: "/images/proud-editor.png", alt: "Trình soạn script", caption: "Trình soạn script" },
     { src: "/images/proud-inject.png", alt: "Inject và quản lý script", caption: "Inject & quản lý script" },
@@ -60,7 +60,7 @@ export function Showcase() {
             className="aspect-[16/9] w-full rounded-[1.5rem] object-cover transition duration-700 group-hover:scale-[1.02]"
           />
           <div className="absolute inset-x-3 bottom-3 flex items-center justify-between rounded-b-[1.5rem] bg-gradient-to-t from-stone-900/70 to-transparent px-6 pb-4 pt-16">
-            <span className="text-lg font-bold text-white">Giao diện chính — Proud Executor</span>
+            <span className="text-lg font-bold text-white">Giao diện chính — Proud</span>
             <span className="glass rounded-full px-4 py-1.5 text-xs font-bold text-crimson-deep">
               Phóng to 🔍
             </span>
@@ -100,7 +100,7 @@ export function Tutorial() {
         <SectionHeader
           eyebrow="Tutorial"
           title="Watch the Full Demo"
-          desc="Xem Proud Executor hoạt động từ A đến Z — cài đặt, inject và viết script chỉ trong vài phút."
+          desc="Xem Proud hoạt động từ A đến Z — cài đặt, inject và viết script chỉ trong vài phút."
         />
 
         <div className="glass relative mt-14 overflow-hidden rounded-[2rem] p-3">
@@ -147,7 +147,7 @@ export function Tutorial() {
             </div>
             <h3 className="mt-5 text-2xl font-black text-stone-900">Video demo đang được hoàn thiện</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Đội ngũ đang hoàn thiện video hướng dẫn đầy đủ. Trong lúc chờ, bạn có thể tải Proud Executor
+              Đội ngũ đang hoàn thiện video hướng dẫn đầy đủ. Trong lúc chờ, bạn có thể tải Proud
               về dùng thử miễn phí 7 ngày và làm theo hướng dẫn cài đặt.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center">

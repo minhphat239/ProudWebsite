@@ -12,7 +12,7 @@ const steps = [
   {
     no: "02",
     icon: "🖱️",
-    title: "Mở Proud Executor",
+    title: "Mở Proud",
     desc: "Bấm đúp shortcut \"Real Crack\" ngoài Desktop. Lần đầu nếu Windows hỏi quyền (UAC), bấm YES để app thêm hosts redirect và loại trừ Defender cho DLL injector.",
     button: false,
   },
@@ -38,7 +38,7 @@ export default function Install() {
       <div className="mx-auto max-w-6xl">
         <SectionHeader
           eyebrow="Installation Guide"
-          title="How to Install Proud Executor"
+          title="How to Install Proud"
           desc="Cài đặt rất dễ dàng — chỉ cần làm theo 4 bước sau. Giữ cửa sổ console của app mở trong lúc dùng."
         />
 

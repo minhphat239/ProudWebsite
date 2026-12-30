@@ -3,7 +3,7 @@ import { TRIAL_DAYS, LICENSE_MAX_DAYS } from "../config";
 
 const faqs = [
   {
-    q: "Proud Executor có mất phí không?",
+    q: "Proud có mất phí không?",
     a: `Tải về và dùng thử miễn phí ${TRIAL_DAYS} ngày (mỗi máy 1 lần, không cần key). Sau khi hết hạn dùng thử, bạn cần license.key để dùng tiếp — liên hệ admin qua Discord hoặc Facebook. Mỗi lần cấp tối đa ${LICENSE_MAX_DAYS} ngày.`,
   },
   {
@@ -19,20 +19,20 @@ const faqs = [
     a: "UNC (Unified Naming Convention) là bộ tiêu chuẩn đo khả năng tương thích của các hàm executor. 96% là tỉ lệ hàm vượt qua bài kiểm tra nội bộ của chúng tôi và có thể thay đổi theo từng bản cập nhật của Roblox.",
   },
   {
-    q: "Cài đặt Proud Executor có khó không?",
+    q: "Cài đặt Proud có khó không?",
     a: "Không. Chỉ cần tải 1 file RealCrack_Setup.exe, chạy và làm theo 4 bước hướng dẫn. Lần đầu trên máy mới, nếu Windows hỏi quyền (UAC) hãy bấm YES để app thêm hosts redirect và loại trừ Defender cho DLL injector.",
   },
   {
     q: "Roblox cập nhật thì sao?",
-    a: "App tự tải đúng bản Roblox hỗ trợ nếu máy bạn còn thiếu. Khi có bản cập nhật mới của Proud Executor, admin sẽ gửi link — bạn chỉ cần tải bản mới cài đè, license.key cũ vẫn dùng tiếp (nếu còn hạn).",
+    a: "App tự tải đúng bản Roblox hỗ trợ nếu máy bạn còn thiếu. Khi có bản cập nhật mới của Proud, admin sẽ gửi link — bạn chỉ cần tải bản mới cài đè, license.key cũ vẫn dùng tiếp (nếu còn hạn).",
   },
   {
-    q: "Dùng Proud Executor có bị ban tài khoản Roblox không?",
+    q: "Dùng Proud có bị ban tài khoản Roblox không?",
     a: "Việc dùng công cụ can thiệp vào Roblox có thể vi phạm Điều khoản dịch vụ của Roblox và có rủi ro bị khóa tài khoản. Hãy dùng trên tài khoản của chính bạn và tự chịu rủi ro — chúng tôi không bảo hành tài khoản Roblox.",
   },
   {
-    q: "Proud Executor do ai phát triển?",
-    a: "Proud Executor được phát triển bởi đội ngũ người Việt Nam với mong muốn mang đến một công cụ đơn giản, ổn định và thân thiện cho cộng đồng Roblox.",
+    q: "Proud do ai phát triển?",
+    a: "Proud được phát triển bởi đội ngũ người Việt Nam với mong muốn mang đến một công cụ đơn giản, ổn định và thân thiện cho cộng đồng Roblox.",
   },
 ];
 
