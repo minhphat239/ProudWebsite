@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { SectionHeader, btnPrimary } from "./ui";
-import { DOWNLOAD_URL } from "../config";
+import { SectionHeader, btnGold } from "./ui";
+import { APP_VERSION, DEMO_VIDEO_URL, DOWNLOAD_URL } from "../config";
 
 function Lightbox({ src, alt, onClose }: { src: string; alt: string; onClose: () => void }) {
   useEffect(() => {
@@ -136,30 +136,47 @@ export function Tutorial() {
       {open && (
         <div
           onClick={() => setOpen(false)}
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-stone-900/70 p-4 backdrop-blur-md"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-stone-900/80 p-4 backdrop-blur-md"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="glass relative w-full max-w-lg rounded-3xl p-8 text-center"
+            className="glass relative w-full max-w-4xl rounded-3xl p-3"
           >
-            <div className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br from-crimson to-crimson-deep text-3xl">
-              🎬
-            </div>
-            <h3 className="mt-5 text-2xl font-black text-stone-900">Video demo đang được hoàn thiện</h3>
-            <p className="mt-3 leading-relaxed text-stone-600">
-              Đội ngũ đang hoàn thiện video hướng dẫn đầy đủ. Trong lúc chờ, bạn có thể tải Proud
-              về dùng thử miễn phí 7 ngày và làm theo hướng dẫn cài đặt.
-            </p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center">
-              <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} className={btnPrimary}>
-                Tải về miễn phí
-              </a>
-              <button
+            <button
+              onClick={() => setOpen(false)}
+              aria-label="Đóng video"
+              className="absolute -right-3 -top-3 z-10 grid h-11 w-11 place-items-center rounded-full bg-gradient-to-br from-crimson to-crimson-deep text-xl font-bold text-white shadow-xl shadow-crimson/40 transition hover:scale-105"
+            >
+              ×
+            </button>
+            <video
+              src={DEMO_VIDEO_URL}
+              poster="/images/proud-main.jpg"
+              controls
+              autoPlay
+              playsInline
+              preload="metadata"
+              className="aspect-video w-full rounded-[1.4rem] bg-stone-950 object-contain shadow-2xl"
+            />
+            <div className="flex flex-wrap items-center justify-between gap-3 px-3 pb-1 pt-4">
+              <div>
+                <div className="text-base font-extrabold text-stone-900">
+                  Proud — Video demo cài đặt &amp; inject
+                </div>
+                <div className="mt-1 text-xs leading-relaxed text-stone-500">
+                  Video minh họa quy trình cài đặt, tải Roblox và inject (ghi lại trước khi ra mắt
+                  giao diện Proud rực rỡ ở v{APP_VERSION.replace(/^v/, "")}).
+                </div>
+              </div>
+              <a
+                href={DOWNLOAD_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
-                className="rounded-2xl px-6 py-3.5 font-semibold text-stone-600 hover:bg-white/70"
+                className={`${btnGold} px-5 py-2.5 text-sm`}
               >
-                Đóng
-              </button>
+                ⬇ Tải Proud {APP_VERSION}
+              </a>
             </div>
           </div>
         </div>

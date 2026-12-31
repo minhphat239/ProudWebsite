@@ -13,7 +13,7 @@ const steps = [
     no: "02",
     icon: "🖱️",
     title: "Mở Proud",
-    desc: "Bấm đúp shortcut \"Real Crack\" ngoài Desktop. Lần đầu nếu Windows hỏi quyền (UAC), bấm YES để app thêm hosts redirect và loại trừ Defender cho DLL injector.",
+    desc: "Bấm đúp shortcut \"Proud Executor\" ngoài Desktop. Lần đầu nếu Windows hỏi quyền (UAC), bấm YES để app thêm hosts redirect và loại trừ Defender cho DLL injector.",
     button: false,
   },
   {
@@ -83,6 +83,31 @@ export default function Install() {
               )}
             </div>
           ))}
+        </div>
+
+        {/* Giao diện Setup mới */}
+        <div className="glass mt-14 overflow-hidden rounded-[2rem] p-3">
+          <a href="/images/proud-setup.jpg" target="_blank" rel="noopener noreferrer" className="block">
+            <img
+              src="/images/proud-setup.jpg"
+              alt={`Giao diện Setup Proud Executor ${APP_VERSION}`}
+              className="w-full rounded-[1.5rem] transition duration-500 hover:scale-[1.01]"
+            />
+          </a>
+          <div className="flex flex-wrap items-center justify-between gap-3 px-4 pb-2 pt-4">
+            <div>
+              <div className="text-base font-bold text-stone-800">
+                Giao diện Setup mới ({APP_VERSION})
+              </div>
+              <div className="mt-1 text-sm leading-relaxed text-stone-600">
+                Wizard 5 bước: Welcome → License → Location → Installing → Finish — chọn thư mục cài
+                đặt, xem dung lượng cần/trống, thanh tiến trình gradient crimson → gold.
+              </div>
+            </div>
+            <span className="rounded-full bg-gold/25 px-4 py-1.5 text-xs font-bold text-crimson-deep">
+              Setup UI
+            </span>
+          </div>
         </div>
       </div>
     </section>
