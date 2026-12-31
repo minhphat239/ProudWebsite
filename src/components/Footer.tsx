@@ -1,5 +1,6 @@
 import { Logo } from "./ui";
 import { DISCORD_URL, FACEBOOK_URL, APP_VERSION } from "../config";
+import { IconFlagVN } from "./icons";
 
 export default function Footer() {
   return (
@@ -17,7 +18,8 @@ export default function Footer() {
               Roblox Executor — tỉ lệ UNC 96%, dùng thử miễn phí 7 ngày, tự động inject, license.key theo máy.
             </p>
             <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-2 text-sm font-semibold text-crimson-deep">
-              🇻🇳 Made with pride in Vietnam · {APP_VERSION}
+              <IconFlagVN className="h-[18px] w-[22px] shrink-0 drop-shadow-sm" />
+              Made with pride in Vietnam · {APP_VERSION}
             </p>
           </div>
 

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Logo, btnPrimary } from "./ui";
 import { DOWNLOAD_URL } from "../config";
+import { IconDownload } from "./icons";
 
 const links = [
   { href: "#features", label: "Tính năng" },
@@ -55,6 +56,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className={`${btnPrimary} hidden px-5 py-2.5 text-sm sm:inline-flex`}
           >
+            <IconDownload className="h-4 w-4" />
             Tải về
           </a>
           <button
@@ -93,6 +95,7 @@ export default function Navbar() {
             onClick={() => setOpen(false)}
             className={`${btnPrimary} mt-2 w-full text-sm`}
           >
+            <IconDownload className="h-4 w-4" />
             Tải về
           </a>
         </div>

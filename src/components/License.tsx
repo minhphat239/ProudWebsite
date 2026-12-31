@@ -1,11 +1,20 @@
 import { btnPrimary } from "./ui";
 import { DOWNLOAD_URL, DISCORD_URL, FACEBOOK_URL, TRIAL_DAYS, LICENSE_MAX_DAYS } from "../config";
+import {
+  IconGift,
+  IconKey,
+  IconRefresh,
+  IconDownload,
+  IconDiscord,
+  IconFacebook,
+  IconSparkle,
+} from "./icons";
 
 const benefits = [
-  { icon: "🎁", text: `Dùng thử miễn phí ${TRIAL_DAYS} ngày — không cần key, mỗi máy 1 lần` },
-  { icon: "🔑", text: `License.key gắn HWID máy bạn, tối đa ${LICENSE_MAX_DAYS} ngày mỗi lần cấp` },
-  { icon: "🔁", text: "Gia hạn hoặc đổi máy: liên hệ Discord/Facebook, nhận license.key mới" },
-  { icon: "⬇️", text: "Cập nhật Real/Roblox mới: admin gửi link, cài đè — license.key cũ dùng tiếp" },
+  { Icon: IconGift, text: `Dùng thử miễn phí ${TRIAL_DAYS} ngày — không cần key, mỗi máy 1 lần`, tile: "from-[#c8102e] via-[#e23b4a] to-[#f5b301]" },
+  { Icon: IconKey, text: `License.key gắn HWID máy bạn, tối đa ${LICENSE_MAX_DAYS} ngày mỗi lần cấp`, tile: "from-[#7a0a1c] via-[#c8102e] to-[#e23b4a]" },
+  { Icon: IconRefresh, text: "Gia hạn hoặc đổi máy: liên hệ Discord/Facebook, nhận license.key mới", tile: "from-[#f5b301] via-[#ffb61e] to-[#f97316]" },
+  { Icon: IconDownload, text: "Cập nhật Real/Roblox mới: admin gửi link, cài đè — license.key cũ dùng tiếp", tile: "from-[#b45309] via-[#e8890c] to-[#f5b301]" },
 ];
 
 export default function License() {
@@ -14,7 +23,7 @@ export default function License() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-crimson/15 bg-white/60 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-crimson backdrop-blur">
-            <span className="h-1.5 w-1.5 rounded-full bg-gold" />
+            <IconSparkle className="h-3.5 w-3.5 text-gold" />
             License &amp; Liên hệ
           </span>
           <h2 className="mt-5 text-3xl font-black tracking-tight text-stone-900 sm:text-4xl md:text-5xl">
@@ -29,14 +38,20 @@ export default function License() {
           </p>
 
           <ul className="mt-8 space-y-4">
-            {benefits.map((b) => (
-              <li key={b.text} className="flex items-center gap-4">
-                <span className="glass grid h-11 w-11 shrink-0 place-items-center rounded-xl text-lg">
-                  {b.icon}
-                </span>
-                <span className="font-medium text-stone-700">{b.text}</span>
-              </li>
-            ))}
+            {benefits.map((b) => {
+              const Icon = b.Icon;
+              return (
+                <li key={b.text} className="flex items-center gap-4">
+                  <span
+                    className={`relative grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br ${b.tile} text-white shadow-md shadow-crimson/25 ring-1 ring-white/60`}
+                  >
+                    <span className="pointer-events-none absolute inset-x-1.5 top-1 h-1/3 rounded-full bg-white/30 blur-[1px]" />
+                    <Icon className="relative h-5 w-5 drop-shadow-[0_1px_2px_rgba(0,0,0,.25)]" />
+                  </span>
+                  <span className="font-medium text-stone-700">{b.text}</span>
+                </li>
+              );
+            })}
           </ul>
         </div>
 
@@ -56,7 +71,8 @@ export default function License() {
               rel="noopener noreferrer"
               className={`${btnPrimary} w-full`}
             >
-              ⬇ Tải Proud miễn phí
+              <IconDownload className="h-4 w-4" />
+              Tải Proud miễn phí
             </a>
 
             <div className="grid gap-3 sm:grid-cols-2">
@@ -66,7 +82,8 @@ export default function License() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#5865F2] px-4 py-3.5 font-semibold text-white shadow-lg shadow-[#5865F2]/30 transition hover:-translate-y-0.5 hover:shadow-xl"
               >
-                💬 Discord
+                <IconDiscord className="h-5 w-5" />
+                Discord
               </a>
               <a
                 href={FACEBOOK_URL}
@@ -74,7 +91,8 @@ export default function License() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#1877F2] px-4 py-3.5 font-semibold text-white shadow-lg shadow-[#1877F2]/30 transition hover:-translate-y-0.5 hover:shadow-xl"
               >
-                📘 Facebook
+                <IconFacebook className="h-5 w-5" />
+                Facebook
               </a>
             </div>
 

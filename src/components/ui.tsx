@@ -1,3 +1,5 @@
+import { IconSparkle } from "./icons";
+
 export const btnPrimary =
   "inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-crimson to-[#e23b4a] px-6 py-3.5 font-semibold text-white shadow-lg shadow-crimson/30 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-crimson/40 active:translate-y-0";
 
@@ -30,7 +32,7 @@ export function SectionHeader({
   return (
     <div className="mx-auto max-w-2xl text-center">
       <span className="inline-flex items-center gap-2 rounded-full border border-crimson/15 bg-white/60 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-crimson backdrop-blur">
-        <span className="h-1.5 w-1.5 rounded-full bg-gold" />
+        <IconSparkle className="h-3.5 w-3.5 text-gold" />
         {eyebrow}
       </span>
       <h2 className="mt-5 text-3xl font-black tracking-tight text-stone-900 sm:text-4xl md:text-5xl">

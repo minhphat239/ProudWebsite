@@ -1,5 +1,6 @@
 import { SectionHeader } from "./ui";
 import { TRIAL_DAYS, LICENSE_MAX_DAYS } from "../config";
+import { IconPlus } from "./icons";
 
 const faqs = [
   {
@@ -50,8 +51,8 @@ export default function FAQ() {
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-stone-900 sm:text-lg">
                 {f.q}
-                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-crimson/10 text-lg text-crimson transition group-open:rotate-45">
-                  +
+                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-br from-crimson to-[#e23b4a] text-white shadow-md shadow-crimson/30 ring-1 ring-white/50 transition duration-300 group-open:rotate-45">
+                  <IconPlus className="h-4 w-4" />
                 </span>
               </summary>
               <p className="mt-4 leading-relaxed text-stone-600">{f.a}</p>

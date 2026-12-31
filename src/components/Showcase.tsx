@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { SectionHeader, btnGold } from "./ui";
 import { APP_VERSION, DEMO_VIDEO_URL, DOWNLOAD_URL } from "../config";
+import { IconDownload, IconPlay, IconSparkle, IconZoom } from "./icons";
 
 function Lightbox({ src, alt, onClose }: { src: string; alt: string; onClose: () => void }) {
   useEffect(() => {
@@ -61,8 +62,9 @@ export function Showcase() {
           />
           <div className="absolute inset-x-3 bottom-3 flex items-center justify-between rounded-b-[1.5rem] bg-gradient-to-t from-stone-900/70 to-transparent px-6 pb-4 pt-16">
             <span className="text-lg font-bold text-white">Giao diện chính — Proud</span>
-            <span className="glass rounded-full px-4 py-1.5 text-xs font-bold text-crimson-deep">
-              Phóng to 🔍
+            <span className="glass inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-bold text-crimson-deep">
+              Phóng to
+              <IconZoom className="h-3.5 w-3.5" />
             </span>
           </div>
         </button>
@@ -116,13 +118,13 @@ export function Tutorial() {
             <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
               <button
                 onClick={() => setOpen(true)}
-                className="group relative grid h-24 w-24 place-items-center rounded-full bg-gold text-crimson-deep shadow-2xl shadow-black/30 transition duration-300 hover:scale-110"
+                className="group relative grid h-24 w-24 place-items-center rounded-full bg-gradient-to-br from-gold via-[#ffd24d] to-[#f5b301] text-crimson-deep shadow-2xl shadow-black/40 ring-4 ring-white/30 transition duration-300 hover:scale-110"
                 aria-label="Phát video demo"
               >
                 <span className="absolute inset-0 rounded-full bg-gold animate-pulse-ring" />
-                <svg viewBox="0 0 24 24" className="relative ml-1.5 h-10 w-10" fill="currentColor">
-                  <path d="M8 5.14v13.72L19 12z" />
-                </svg>
+                <IconSparkle className="absolute -left-3 -top-2 h-6 w-6 text-white drop-shadow" />
+                <IconSparkle className="absolute -bottom-1 -right-3 h-4 w-4 text-gold-soft drop-shadow" />
+                <IconPlay className="relative ml-1.5 h-10 w-10" />
               </button>
               <h3 className="mt-6 text-2xl font-black sm:text-3xl">Watch the Full Demo</h3>
               <p className="mt-2 max-w-md px-6 text-sm text-white/85 sm:text-base">
@@ -175,7 +177,8 @@ export function Tutorial() {
                 onClick={() => setOpen(false)}
                 className={`${btnGold} px-5 py-2.5 text-sm`}
               >
-                ⬇ Tải Proud {APP_VERSION}
+                <IconDownload className="h-4 w-4" />
+                Tải Proud {APP_VERSION}
               </a>
             </div>
           </div>

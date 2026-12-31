@@ -1,33 +1,49 @@
 import { SectionHeader } from "./ui";
 import { DOWNLOAD_URL, APP_VERSION } from "../config";
+import {
+  IconDownload,
+  IconCursor,
+  IconGamepad,
+  IconRocket,
+  IconShieldAlert,
+  IconSparkle,
+} from "./icons";
 
 const steps = [
   {
     no: "01",
-    icon: "📥",
+    Icon: IconDownload,
     title: "Tải & cài đặt",
     desc: `Tải file RealCrack_Setup.exe (bản ${APP_VERSION}) bằng nút bên dưới rồi chạy — không cần quyền Admin.`,
+    tile: "from-[#7a0a1c] via-[#c8102e] to-[#e23b4a]",
+    shadow: "shadow-crimson/35",
     button: true,
   },
   {
     no: "02",
-    icon: "🖱️",
+    Icon: IconCursor,
     title: "Mở Proud",
     desc: "Bấm đúp shortcut \"Proud Executor\" ngoài Desktop. Lần đầu nếu Windows hỏi quyền (UAC), bấm YES để app thêm hosts redirect và loại trừ Defender cho DLL injector.",
+    tile: "from-[#c8102e] via-[#e23b4a] to-[#f5b301]",
+    shadow: "shadow-coral/35",
     button: false,
   },
   {
     no: "03",
-    icon: "🎮",
+    Icon: IconGamepad,
     title: "Tự động inject",
     desc: "App tự mở Real, mở Roblox (tự tải bản Roblox hỗ trợ nếu máy thiếu) và tự inject. Vào Blox Fruits hoặc game bất kỳ.",
+    tile: "from-[#f59e0b] via-[#f5b301] to-[#f97316]",
+    shadow: "shadow-amber-500/35",
     button: false,
   },
   {
     no: "04",
-    icon: "🚀",
+    Icon: IconRocket,
     title: "Chạy script",
     desc: "Trong Real Editor mở tab Maru_Free.luau → bấm Execute, hoặc tạo script mới. Dùng thử miễn phí 7 ngày, sau đó cần license.key.",
+    tile: "from-[#b45309] via-[#e23b4a] to-[#7a0a1c]",
+    shadow: "shadow-amber-700/30",
     button: false,
   },
 ];
@@ -44,7 +60,9 @@ export default function Install() {
 
         {/* Warning */}
         <div className="glass mx-auto mt-12 flex max-w-4xl items-start gap-4 rounded-2xl border-gold/50 bg-gold/15 p-5">
-          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold/40 text-xl">⚠️</span>
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#f5b301] to-[#f97316] text-white shadow-lg shadow-amber-500/35 ring-1 ring-white/50">
+            <IconShieldAlert className="h-6 w-6" />
+          </span>
           <p className="leading-relaxed text-stone-800">
             <b className="text-crimson-deep">Quan trọng:</b> Lần đầu chạy trên máy mới, app có thể hỏi quyền
             Admin (UAC) 1–2 lần — hãy bấm <b>YES</b> để app thêm hosts redirect cho injector và loại trừ
@@ -56,33 +74,45 @@ export default function Install() {
           {/* connecting line (desktop) */}
           <div className="absolute left-[12%] right-[12%] top-12 hidden h-0.5 bg-gradient-to-r from-crimson/0 via-crimson/40 to-crimson/0 lg:block" />
 
-          {steps.map((s) => (
-            <div
-              key={s.no}
-              className="glass group relative flex flex-col rounded-3xl p-6 transition duration-500 hover:-translate-y-2 hover:shadow-2xl"
-            >
-              <div className="flex items-center justify-between">
-                <div className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-crimson to-crimson-deep text-2xl shadow-lg shadow-crimson/30">
-                  {s.icon}
+          {steps.map((s) => {
+            const Icon = s.Icon;
+            return (
+              <div
+                key={s.no}
+                className="glass group relative flex flex-col rounded-3xl p-6 transition duration-500 hover:-translate-y-2 hover:shadow-2xl"
+              >
+                <div className="flex items-center justify-between">
+                  <div
+                    className={`relative grid h-16 w-16 place-items-center rounded-[1.3rem] bg-gradient-to-br ${s.tile} text-white shadow-lg ${s.shadow} ring-1 ring-white/60 transition duration-500 group-hover:-rotate-3 group-hover:scale-110`}
+                  >
+                    <span className="pointer-events-none absolute inset-x-2 top-1.5 h-1/3 rounded-full bg-white/30 blur-[1.5px]" />
+                    <Icon className="relative h-8 w-8 drop-shadow-[0_1px_2px_rgba(0,0,0,.25)]" />
+                    <span className="absolute -right-2 -top-2 grid h-6 w-6 place-items-center rounded-full bg-white text-crimson shadow-md ring-1 ring-gold/50">
+                      <IconSparkle className="h-3.5 w-3.5" />
+                    </span>
+                  </div>
+                  <span className="bg-gradient-to-br from-gold to-crimson bg-clip-text text-4xl font-black text-transparent">
+                    {s.no}
+                  </span>
                 </div>
-                <span className="text-4xl font-black text-gold/70">{s.no}</span>
+
+                <h3 className="mt-6 text-lg font-extrabold text-stone-900">{s.title}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-stone-600">{s.desc}</p>
+
+                {s.button && (
+                  <a
+                    href={DOWNLOAD_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-gold to-[#ffd24d] px-4 py-2.5 text-sm font-bold text-crimson-deep shadow-md shadow-gold/30 transition hover:-translate-y-0.5 hover:shadow-lg"
+                  >
+                    <IconDownload className="h-4 w-4" />
+                    Tải về miễn phí ({APP_VERSION})
+                  </a>
+                )}
               </div>
-
-              <h3 className="mt-6 text-lg font-extrabold text-stone-900">{s.title}</h3>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-stone-600">{s.desc}</p>
-
-              {s.button && (
-                <a
-                  href={DOWNLOAD_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-gold to-[#ffd24d] px-4 py-2.5 text-sm font-bold text-crimson-deep shadow-md shadow-gold/30 transition hover:-translate-y-0.5 hover:shadow-lg"
-                >
-                  ⬇ Tải về miễn phí ({APP_VERSION})
-                </a>
-              )}
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Giao diện Setup mới */}
@@ -104,7 +134,8 @@ export default function Install() {
                 đặt, xem dung lượng cần/trống, thanh tiến trình gradient crimson → gold.
               </div>
             </div>
-            <span className="rounded-full bg-gold/25 px-4 py-1.5 text-xs font-bold text-crimson-deep">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-gold/25 px-4 py-1.5 text-xs font-bold text-crimson-deep">
+              <IconSparkle className="h-3.5 w-3.5 text-crimson" />
               Setup UI
             </span>
           </div>
