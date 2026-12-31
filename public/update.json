@@ -1,10 +1,10 @@
 {
-  "version": "2.4.0",
-  "buildId": "rc-202612310831",
-  "builtAt": "2026-12-31T08:31:28.426Z",
-  "publishedAt": "2026-12-31T16:02:12.766Z",
+  "version": "2.4.1",
+  "buildId": "rc-202612311651",
+  "builtAt": "2026-12-31T16:51:13.249Z",
+  "publishedAt": "2026-12-31T16:52:21.548Z",
   "url": "download/RealCrack_Setup.exe",
-  "size": 65719296,
-  "sha256": "fcc309cc9c1c850545afc7ef6c295e7513051f54d4623340bc707252748a04a8",
-  "notes": "Proud Executor v2.4.0 — tự động cập nhật qua website (update.json)."
+  "size": 65722368,
+  "sha256": "4e3cb54cc6479e82e9c2e62005418389ed3dfa20adb12bf372571539cdf589af",
+  "notes": "Proud Executor v2.4.1 — tự động cập nhật qua website (update.json)."
 }

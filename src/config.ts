@@ -7,7 +7,7 @@ export const DOWNLOAD_URL_DRIVE =
   "https://drive.google.com/file/d/1IZRs3sfahCxa4munbb9yAi-oDzKjXiP9/view?usp=sharing";
 export const DISCORD_URL = "https://discord.com/users/1125275807359709276";
 export const FACEBOOK_URL = "https://www.facebook.com/minhphat.239";
-export const APP_VERSION = "v2.4.0";
+export const APP_VERSION = "v2.4.1";
 export const TRIAL_DAYS = 7;
 export const LICENSE_MAX_DAYS = 30;
 // Video demo cài đặt + inject (host trên gh-pages: videos/proud-demo.mp4)
