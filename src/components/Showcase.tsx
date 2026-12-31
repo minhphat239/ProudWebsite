@@ -164,8 +164,8 @@ export function Tutorial() {
                   Proud — Video demo cài đặt &amp; inject
                 </div>
                 <div className="mt-1 text-xs leading-relaxed text-stone-500">
-                  Video minh họa quy trình cài đặt, tải Roblox và inject (ghi lại trước khi ra mắt
-                  giao diện Proud rực rỡ ở v{APP_VERSION.replace(/^v/, "")}).
+                  Video quay trực tiếp trên Proud Executor {APP_VERSION}: Setup wizard 5 bước (Welcome →
+                  License → Location → Installing → Finish) → giao diện Proud rực rỡ → tự động inject Roblox.
                 </div>
               </div>
               <a
