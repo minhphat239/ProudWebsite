@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
-  "buildId": "rc-202612310229",
-  "builtAt": "2026-12-31T02:29:11.738Z",
-  "publishedAt": "2026-12-31T02:29:49.153Z",
+  "version": "2.4.0",
+  "buildId": "rc-202612310831",
+  "builtAt": "2026-12-31T08:31:28.426Z",
+  "publishedAt": "2026-12-31T16:02:12.766Z",
   "url": "download/RealCrack_Setup.exe",
-  "size": 65711616,
-  "sha256": "2ad66ee826406102101398d9c1458a29b290a1968f097d902c5053201811c475",
-  "notes": "Proud Executor v2.3.0: tu dong cap nhat qua website (update.json) - check_update.bat / realcrack.bat update; tu tai + xac minh sha256 + cai dat & mo lai app."
+  "size": 65719296,
+  "sha256": "fcc309cc9c1c850545afc7ef6c295e7513051f54d4623340bc707252748a04a8",
+  "notes": "Proud Executor v2.4.0 — tự động cập nhật qua website (update.json)."
 }
