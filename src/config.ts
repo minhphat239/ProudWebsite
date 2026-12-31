@@ -1,5 +1,9 @@
 // Thông tin sản phẩm — cập nhật khi có bản mới (khớp RealCrack / D:\RealCrack\docs\TIEN_TRINH.md)
-export const DOWNLOAD_URL =
+// File cài đặt được host ngay trên website (nhánh gh-pages: download/RealCrack_Setup.exe).
+// Đường dẫn tương đối để chạy đúng cả khi deploy ở /ProudWebsite/ (GitHub Pages) lẫn domain riêng.
+export const DOWNLOAD_URL = "download/RealCrack_Setup.exe";
+// Link dự phòng (Google Drive, cùng file):
+export const DOWNLOAD_URL_DRIVE =
   "https://drive.google.com/file/d/1IZRs3sfahCxa4munbb9yAi-oDzKjXiP9/view?usp=sharing";
 export const DISCORD_URL = "https://discord.com/users/1125275807359709276";
 export const FACEBOOK_URL = "https://www.facebook.com/minhphat.239";
