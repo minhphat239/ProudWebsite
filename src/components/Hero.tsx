@@ -62,7 +62,7 @@ export default function Hero() {
         <div className="relative animate-fade-up [animation-delay:150ms]">
           <div className="glass animate-float rounded-[2rem] p-3">
             <img
-              src="/images/proud-main.jpg"
+              src="images/proud-main.jpg"
               alt="Giao diện Proud"
               className="aspect-[4/3] w-full rounded-[1.5rem] object-cover"
             />

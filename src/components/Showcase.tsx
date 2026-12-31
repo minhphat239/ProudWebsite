@@ -34,10 +34,10 @@ function Lightbox({ src, alt, onClose }: { src: string; alt: string; onClose: ()
 export function Showcase() {
   const [active, setActive] = useState<{ src: string; alt: string } | null>(null);
 
-  const big = { src: "/images/proud-main.jpg", alt: "Giao diện chính của Proud" };
+  const big = { src: "images/proud-main.jpg", alt: "Giao diện chính của Proud" };
   const small = [
-    { src: "/images/proud-editor.jpg", alt: "Trình soạn script", caption: "Trình soạn script" },
-    { src: "/images/proud-inject.jpg", alt: "Inject và quản lý script", caption: "Inject & quản lý script" },
+    { src: "images/proud-editor.jpg", alt: "Trình soạn script", caption: "Trình soạn script" },
+    { src: "images/proud-inject.jpg", alt: "Inject và quản lý script", caption: "Inject & quản lý script" },
   ];
 
   return (
@@ -106,7 +106,7 @@ export function Tutorial() {
         <div className="glass relative mt-14 overflow-hidden rounded-[2rem] p-3">
           <div className="relative aspect-video overflow-hidden rounded-[1.5rem]">
             <img
-              src="/images/proud-editor.jpg"
+              src="images/proud-editor.jpg"
               alt=""
               aria-hidden="true"
               className="h-full w-full scale-110 object-cover blur-md"
@@ -151,7 +151,7 @@ export function Tutorial() {
             </button>
             <video
               src={DEMO_VIDEO_URL}
-              poster="/images/proud-main.jpg"
+              poster="images/proud-main.jpg"
               controls
               autoPlay
               playsInline

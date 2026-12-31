@@ -87,9 +87,9 @@ export default function Install() {
 
         {/* Giao diện Setup mới */}
         <div className="glass mt-14 overflow-hidden rounded-[2rem] p-3">
-          <a href="/images/proud-setup.jpg" target="_blank" rel="noopener noreferrer" className="block">
+          <a href="images/proud-setup.jpg" target="_blank" rel="noopener noreferrer" className="block">
             <img
-              src="/images/proud-setup.jpg"
+              src="images/proud-setup.jpg"
               alt={`Giao diện Setup Proud Executor ${APP_VERSION}`}
               className="w-full rounded-[1.5rem] transition duration-500 hover:scale-[1.01]"
             />

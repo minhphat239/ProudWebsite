@@ -11,7 +11,7 @@ export const btnGhost =
 export function Logo({ className = "h-10 w-10" }: { className?: string }) {
   return (
     <img
-      src="/images/proud-avatar.png"
+      src="images/proud-avatar.png"
       alt="Proud"
       className={`shrink-0 rounded-2xl object-cover shadow-lg shadow-crimson/25 ${className}`}
     />
